@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.dem
+*.dem.gz
+*.dem.zst
+*.analysis.json
+*.json
